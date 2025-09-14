@@ -1,0 +1,9 @@
+POST http://localhost:3002/api/diaries
+Content-Type: application/json
+
+{
+  "date": "2025-09-06",
+  "weather": "sunny",
+  "visibility": "great",
+  "comment": "Went for a run, felt amazing!"
+}
